@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Research Model Connections | Michael J. Puma</title>
+  <meta name="description" content="How selected food-system models connect to a common nutrient-reporting layer without sharing a solver or changing their inputs.">
+  <link rel="canonical" href="https://mjpuma.github.io/model-connections.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#003865;--blue:#9BCBEB;--gold:#C4A265;--ink:#1A2B3C;--muted:#5e7182;--line:#d8e6ef;--paper:#f6f9fc}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.58 'DM Sans',sans-serif}a{color:#07527f;text-underline-offset:3px}a:focus-visible{outline:2px solid #886331;outline-offset:4px}
+    .site-header{background:var(--navy);color:#fff}.header-inner{max-width:1120px;margin:auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .brand{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:600 1.25rem 'EB Garamond',serif}.brand span{color:var(--blue)}
+    .header-lion-crop{display:block;position:relative;width:64px;height:48px;overflow:hidden;border:1px solid #fff8;border-radius:3px;flex-shrink:0}.header-lion{position:absolute;width:105px;height:auto;max-width:none;left:-8px;top:-5px;display:block}
+    nav a{font-size:.83rem;font-weight:600;color:var(--blue)}.hero{background:linear-gradient(130deg,#003865,#164d76);padding:54px 24px;color:#fff;border-bottom:4px solid var(--gold)}.hero-inner,main{max-width:1072px;margin:auto}
+    .label{font-size:.72rem;text-transform:uppercase;letter-spacing:.10em;font-weight:700;color:#745a2b;margin:0}.hero .label{color:#e6c991}
+    h1,h2,h3{font-family:'EB Garamond',serif;line-height:1.18}h1{font-size:clamp(2.55rem,6vw,4.1rem);font-weight:500;margin:6px 0 12px}h2{font-size:1.8rem;font-weight:500;color:var(--navy);margin:0 0 12px}h3{font-size:1.34rem;color:var(--navy);margin:3px 0 7px}.hero p:not(.label){color:#e0edf7;max-width:760px;margin:0}
+    main{padding:32px 24px 58px}.map{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);align-items:start;gap:24px}.nodes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.node{background:#fff;border:1px solid var(--line);border-radius:10px;padding:15px;min-width:0}.node p:not(.label),.shared p:not(.label),.notes p{margin:0 0 9px}.small{font-size:.86rem;font-weight:600}.shared{background:#eaf2f8;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:19px}.shared h3{font-size:1.7rem}.notes{margin-top:28px;padding-top:21px;border-top:1px solid var(--line)}.notes .lineage{font-weight:700;color:var(--navy)}footer{background:var(--navy);color:#c4ddec;text-align:center;padding:25px 20px;font-size:.85rem}footer a{color:var(--blue)}
+    @media(max-width:720px){.map{grid-template-columns:1fr;gap:20px}.hero{padding:36px 20px}main{padding:24px 20px 40px}}@media(max-width:460px){.nodes{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="./index.html"><span class="header-lion-crop"><img class="header-lion" src="./assets/creative/scholars-lion-banner.jpg" alt="Scholar’s Lion" width="61" height="48"></span>Michael J. Puma <span>· Columbia</span></a>
+  <nav aria-label="Main navigation">
+    <a href="./software.html">← Research Software</a>
+  </nav>
+</div></header>
+<section class="hero"><div class="hero-inner">
+  <p class="label">Research software · Food systems</p>
+  <h1>Research Model Connections</h1>
+  <p>Which results can be used together, what passes between tools, and where the scientific assumptions change.</p>
+</div></section>
+<main>
+  <div class="map">
+    <section aria-labelledby="model-outputs">
+      <h2 id="model-outputs">Model outputs</h2>
+      <div class="nodes">
+        <article class="node"><p class="label">Basin and country</p><h3><a href="https://github.com/mjpuma/WatershedFood">WatershedFood</a></h3><p>Harvested paddy tonnes. A named milling scenario is required before applying rice composition.</p><a class="small" href="https://github.com/mjpuma/WatershedFood/blob/main/README.md#foodnutritiondb-energy-reporting">Repository instructions →</a></article>
+        <article class="node"><p class="label">National trade and stocks</p><h3><a href="https://github.com/mjpuma/FoodShockCascadeModel">Food Shock Cascade</a></h3><p>Modeled production or domestic-use losses in tonnes. The rice results are already milled.</p><a class="small" href="https://github.com/mjpuma/FoodShockCascadeModel/blob/master/README.md#foodnutritiondb-energy-reporting">Repository instructions →</a></article>
+        <article class="node"><p class="label">Historical production context</p><h3><a href="https://github.com/mjpuma/AgRichterScale">AgRichter Scale</a></h3><p>Reported national wheat and maize production. Existing kcal estimates of event losses are separate.</p><a class="small" href="https://github.com/mjpuma/AgRichterScale/blob/main/README.md#foodnutritiondb-energy-reporting">Repository instructions →</a></article>
+        <article class="node"><p class="label">Bilateral shipments</p><h3><a href="https://github.com/mjpuma/FoodTradeNetwork">Virtual Water Trade</a></h3><p>Original commodity tonnes, counted once per shipment across water categories.</p><a class="small" href="https://github.com/mjpuma/FoodTradeNetwork/blob/main/README.md#foodnutritiondb-energy-reporting">Repository instructions →</a></article>
+      </div>
+    </section>
+    <section aria-labelledby="shared-reporting">
+      <h2 id="shared-reporting">Shared reporting</h2>
+      <div class="shared">
+        <p class="label">Optional step after each model</p>
+        <h3><a href="./FoodNutritionDB/">FoodNutritionDB</a></h3>
+        <p>A versioned lookup turns selected crop quantities into illustrative calorie equivalents and writes a separate report. It records the source observation and any conversion applied.</p>
+        <p>The underlying models still run independently. These equivalents do not estimate what people eat.</p>
+        <a class="small" href="https://github.com/mjpuma/FoodNutritionDB/blob/fe397b5b00f0402e2688efc5798130115d51447d/docs/model-energy-reporting.md">Reporting code and supported inputs →</a>
+      </div>
+    </section>
+  </div>
+  <section class="notes" aria-labelledby="tested-handoff">
+    <h2 id="tested-handoff">One tested handoff</h2>
+    <p class="lineage">WatershedFood harvest scenario → Food Shock Cascade → FoodNutritionDB reporting</p>
+    <p>A hypothetical Mississippi Basin paddy-rice loss was converted to milled tonnes using FSC’s existing factor and run on its 2020 trade network. Calorie equivalents were calculated afterward. This was a pilot test, not an automated connection between the models.</p>
+    <p>This map shows tested links. The <a href="./software.html">Research Software index</a> covers the broader portfolio.</p>
+  </section>
+</main>
+<footer>Michael J. Puma · Columbia Climate School &nbsp;·&nbsp; <a href="./index.html">Home</a> &nbsp;·&nbsp; <a href="https://github.com/mjpuma">GitHub</a></footer>
+</body>
+</html>
