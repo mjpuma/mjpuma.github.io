@@ -7,7 +7,7 @@
   <meta name="description" content="Michael J. Puma, Professor of Climate at Columbia University. Research on systemic risks in food systems, crisis impacts, human mobility, and decision-making under uncertainty." />
   <link rel="canonical" href="https://mjpuma.github.io/" />
   <meta property="og:title" content="Michael J. Puma — Columbia Climate School" />
-  <meta property="og:description" content="Understanding how crises propagate through interconnected food systems, how they affect people, and how human decisions shape their consequences." />
+  <meta property="og:description" content="Research on food-system risks, the consequences of food crises, and decision-making under uncertainty." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://mjpuma.github.io/" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -119,10 +119,9 @@
     .hero-inner {
       max-width: 1100px;
       margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1fr 340px;
-      gap: 48px;
-      align-items: start;
+    }
+    .hero-copy {
+      max-width: 800px;
     }
     .hero h1 {
       font-family: 'EB Garamond', serif;
@@ -199,46 +198,6 @@
     }
     .btn-outline:hover { background: rgba(155,203,235,0.1); border-color: var(--cblu); }
 
-    /* Stats sidebar */
-    .stats-sidebar {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      padding-top: 8px;
-    }
-    .stat-card {
-      background: rgba(255,255,255,0.05);
-      border: 1px solid rgba(155,203,235,0.2);
-      border-radius: 8px;
-      padding: 16px 20px;
-    }
-    .stat-num {
-      font-family: 'EB Garamond', serif;
-      font-size: 2.2rem;
-      font-weight: 600;
-      color: var(--gold);
-      line-height: 1;
-      margin-bottom: 4px;
-    }
-    .stat-label { font-size: 0.85rem; color: var(--cblu); font-weight: 500; } /* was 0.8rem */
-    .stat-sub   { font-size: 0.78rem; color: rgba(155,203,235,0.6); margin-top: 2px; } /* was 0.72rem */
-    .nature-banner {
-      background: rgba(196,162,101,0.12);
-      border: 1px solid rgba(196,162,101,0.35);
-      border-radius: 8px;
-      padding: 16px 20px;
-      text-align: center;
-    }
-    .nature-num {
-      font-family: 'EB Garamond', serif;
-      font-size: 2.8rem;
-      color: var(--gold);
-      font-weight: 600;
-      line-height: 1;
-    }
-    .nature-label { font-size: 0.85rem; color: var(--cblu); margin: 4px 0 8px; font-weight: 500; } /* was 0.8rem */
-    .nature-list  { font-size: 0.78rem; color: rgba(155,203,235,0.65); line-height: 1.7; }          /* was 0.7rem */
-
     /* ── MAIN ── */
     main { max-width: 1100px; margin: 0 auto; padding: 48px 24px; }
 
@@ -305,6 +264,7 @@
       margin-bottom: 4px;
       line-height: 1.35;
     }
+    .paper-title a { color: inherit; text-underline-offset: 0.15em; }
     .paper-desc {
       font-size: 0.875rem; /* was 0.8rem — key fix */
       color: var(--gry);
@@ -354,9 +314,6 @@
 
     /* ── RESPONSIVE ── */
     @media (max-width: 900px) {
-      .hero-inner { grid-template-columns: 1fr; }
-      .stats-sidebar { flex-direction: row; flex-wrap: wrap; }
-      .stat-card { flex: 1; min-width: 140px; }
       .acts-grid { grid-template-columns: 1fr; }
       .leadership-grid, .teaching-grid { grid-template-columns: 1fr; }
     }
@@ -406,48 +363,21 @@
   <!-- HERO -->
   <section class="hero">
     <div class="hero-inner">
-      <div>
+      <div class="hero-copy">
         <p class="hero-role">Professor of Climate &nbsp;·&nbsp; Director, CCSR &nbsp;·&nbsp; Columbia Climate School / NASA GISS</p>
         <h1>Michael J. Puma</h1>
         <div class="core-theme-box">
           <div class="core-theme-label">Research Focus</div>
-          <p>My research examines systemic risks in food systems, with particular attention to climate extremes, agricultural production shocks, trade networks, and resource dependencies. I investigate how these disturbances affect food security, livelihoods, and human mobility, using quantitative models and network analysis, with applications to early warning and crisis decision-making.</p>
+          <p>My research examines how shocks to food production spread through trade, and why their effects on food security, livelihoods, and mobility differ across places. I use network analysis and quantitative models to study these risks and to develop tools for early warning and planning.</p>
         </div>
         <div class="theory-change-box">
           <div class="core-theme-label">Scientific Premise</div>
-          <p>Food crises emerge from interactions among environmental disturbances, interconnected economic systems, and human decisions. Understanding their dynamics requires quantitative models that capture both the propagation of shocks and the decisions that amplify or mitigate their consequences.</p>
+          <p>The consequences of a harvest failure depend in part on how households, traders, and governments respond. A question for the next phase of this research is how people interpret incomplete evidence and make decisions in a crisis, and how these decisions can be represented in models used for early warning and response.</p>
         </div>
         <div class="hero-links">
           <a href="./cv.pdf" class="btn-primary" target="_blank" rel="noopener">Download CV</a>
           <a href="https://scholar.google.com/citations?user=L4T5olUAAAAJ&hl=en" class="btn-outline" target="_blank" rel="noopener">Publications</a>
           <a href="mailto:mjp38@columbia.edu" class="btn-outline">Contact</a>
-        </div>
-      </div>
-      <div class="stats-sidebar">
-        <div class="nature-banner">
-          <div class="nature-num">9</div>
-          <div class="nature-label">Publications in Nature Portfolio journals</div>
-          <div class="nature-list">
-            Nature &nbsp;·&nbsp; Nature Food (×4)<br>
-            Nature Communications<br>
-            Nature Sustainability (×2)<br>
-            Communications Earth &amp; Environment
-          </div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-num">9,127</div>
-          <div class="stat-label">Total citations</div>
-          <div class="stat-sub">6,230 since 2021 &nbsp;·&nbsp; h-index 37</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-num">37</div>
-          <div class="stat-label">h-index</div>
-          <div class="stat-sub">36 since 2021 &nbsp;·&nbsp; i10: 55 total, 52 since 2021</div>
-        </div>
-        <div class="stat-card" style="background:rgba(196,162,101,0.08); border-color:rgba(196,162,101,0.3);">
-          <div class="stat-num" style="font-size:1.1rem; color:var(--gold);">1,200+</div>
-          <div class="stat-label">2026 citation pace</div>
-          <div class="stat-sub">On pace for highest year on record</div>
         </div>
       </div>
     </div>
@@ -466,21 +396,21 @@
         <div class="act-card">
           <div class="act-header act1">I — Systemic Risks in Food Systems</div>
           <div class="act-body">
-            <p class="paper-desc">Established research on how interconnected food production, trade, and resource systems transmit shocks and shape vulnerability.</p>
+            <p class="paper-desc">How do trade and shared resource dependencies affect countries’ exposure to production losses?</p>
             <div class="paper">
-              <div class="paper-tag">ERL 2015 · First-author · 602 citations</div>
-              <div class="paper-title">Assessing the Evolving Fragility of the Global Food System</div>
-              <div class="paper-desc">Quantifies systemic vulnerability to large-scale climate anomalies and the role of international trade in transmitting risk.</div>
+              <div class="paper-tag">Environmental Research Letters · 2015</div>
+              <div class="paper-title"><a href="https://doi.org/10.1088/1748-9326/10/2/024007">Assessing the Evolving Fragility of the Global Food System</a></div>
+              <div class="paper-desc">Simulates how changes in wheat and rice trade altered countries’ exposure to harvest failures abroad.</div>
             </div>
             <div class="paper">
-              <div class="paper-tag">Nature 2017 · 1,044 citations</div>
-              <div class="paper-title">Groundwater Depletion Embedded in International Food Trade</div>
-              <div class="paper-desc">Shows how food trade connects consumption to groundwater depletion in water-stressed producing regions.</div>
+              <div class="paper-tag">Nature · 2017</div>
+              <div class="paper-title"><a href="https://doi.org/10.1038/nature21403">Groundwater Depletion Embedded in International Food Trade</a></div>
+              <div class="paper-desc">Traces groundwater depletion from crop production to the countries that import those crops.</div>
             </div>
             <div class="paper">
               <div class="paper-tag">Frontiers in Sustainable Food Systems · 2020</div>
-              <div class="paper-title">Simulating the Cascading Effects of an Extreme Agricultural Production Shock</div>
-              <div class="paper-desc">Develops network-based simulations of how production losses, reserves, and trade allocation shape cascading food-availability impacts.</div>
+              <div class="paper-title"><a href="https://doi.org/10.3389/fsufs.2020.00026">Simulating the Cascading Effects of an Extreme Agricultural Production Shock</a></div>
+              <div class="paper-desc">Uses a modern-day U.S. Dust Bowl scenario to examine how grain reserves and trade shape the effects of a multiyear harvest failure.</div>
             </div>
           </div>
         </div>
@@ -488,40 +418,39 @@
         <div class="act-card">
           <div class="act-header act2">II — Crises and Human Consequences</div>
           <div class="act-body">
-            <p class="paper-desc">Extending the analysis of systemic disruptions to famine, vulnerability, migration, and the distribution of their effects across populations.</p>
+            <p class="paper-desc">When do disruptions in food supply contribute to famine or migration, and where are the effects most severe?</p>
             <div class="paper">
               <div class="paper-tag">Nature Food · 2026</div>
               <div class="paper-title"><a href="https://doi.org/10.1038/s43016-026-01460-8">El Niño &amp; Famine in Early Modern Europe</a></div>
-              <div class="paper-desc">El Niño was associated with a higher risk of famine in Central Europe between 1500 and 1800.</div>
+              <div class="paper-desc">El Niño was associated with an increased likelihood of famine onset in Central Europe between 1500 and 1800.</div>
             </div>
             <div class="paper">
-              <div class="paper-tag">PNAS · Submitting</div>
-              <div class="paper-title">Network Models Reveal Food &amp; Water Vulnerability in African Migration</div>
-              <div class="paper-desc">Examines how food and water vulnerabilities relate to migration within interconnected systems.</div>
+              <div class="paper-tag">Work in progress</div>
+              <div class="paper-title">Food, Water, and Migration in Africa</div>
+              <div class="paper-desc">Uses network models to study how exposure to food and water insecurity relates to patterns of migration.</div>
             </div>
             <div class="paper">
-              <div class="paper-tag">Science · In prep · First-author</div>
+              <div class="paper-tag">Research project</div>
               <div class="paper-title">AgRichter Scale</div>
-              <div class="paper-desc">Develops a framework to bound the potential impacts of spatially extensive hazards, with applications to agriculture and other systems.</div>
+              <div class="paper-desc">Estimates upper bounds on agricultural production losses from hazards that affect large areas.</div>
             </div>
           </div>
         </div>
 
         <div class="act-card">
-          <div class="act-header act3">III — Decisions Under Crisis</div>
+          <div class="act-header act3">III — Decision-Making in Crises</div>
           <div class="act-body">
-            <p class="paper-desc">An emerging direction: understanding how people and institutions respond under uncertainty, and incorporating behavioral mechanisms into quantitative crisis models.</p>
+            <p class="paper-desc">How do people make decisions when the evidence is incomplete and the cost of waiting is high?</p>
             <div class="paper">
-              <div class="paper-tag">PNAS · In prep · First-author</div>
-              <div class="paper-title">Deliberation in Nuclear Evacuation (S1/S2)</div>
-              <div class="paper-desc">Studies how deliberation and experience may affect evacuation decisions during emergencies.</div>
+              <div class="paper-tag">Work in progress</div>
+              <div class="paper-title">Deliberation in Nuclear Evacuation</div>
+              <div class="paper-desc">Examines how deliberation and prior experience affect evacuation choices.</div>
             </div>
             <div class="paper">
-              <div class="paper-tag">In prep · First-author · Exploratory methods</div>
-              <div class="paper-title">CHSH Violations as Fingerprints of Systemic Fragility</div>
-              <div class="paper-desc">Explores whether quantum-inspired probability tools can characterize patterns of dependence in financial markets during stress, without assuming a physical quantum mechanism.</div>
+              <div class="paper-tag">Work in progress</div>
+              <div class="paper-title">Testing CHSH Inequalities in Financial Markets</div>
+              <div class="paper-desc">Applies a test from quantum probability to study how asset returns vary together during market stress.</div>
             </div>
-            <p class="paper-desc">Longer term, this work seeks to connect insights from cognition and decision-making with models of food-system crises.</p>
           </div>
         </div>
 
@@ -536,12 +465,12 @@
         <div class="course-card">
           <div class="course-name">Global Food Trade, Shocks &amp; Migration</div>
           <div class="course-meta">Columbia Climate School &nbsp;·&nbsp; Graduate course</div>
-          <div class="course-desc">Examines the bidirectional dynamics among food trade network shocks, food security, and human displacement.</div>
+          <div class="course-desc">Examines how disruptions in food trade affect food security and how food insecurity and displacement are linked.</div>
         </div>
         <div class="course-card">
           <div class="course-name">Water Governance</div>
           <div class="course-meta">Columbia Climate School &nbsp;·&nbsp; Graduate course</div>
-          <div class="course-desc">Governance of water resources across political, social, and economic dimensions; from water rights and equity to integrated management at local and international scales.</div>
+          <div class="course-desc">Examines water rights, equity, and the institutions that govern water allocation and management.</div>
         </div>
       </div>
     </section>
