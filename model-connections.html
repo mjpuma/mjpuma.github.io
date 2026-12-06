@@ -25,6 +25,13 @@
     @media(max-width:620px){.wrap,.header-inner{padding-inline:20px}.hero-content{padding-block:38px 42px}.hero h1{font-size:clamp(2.45rem,11vw,3.05rem);text-wrap:balance}.hero-break{display:none}.header-inner{padding-block:8px}.contours{width:100%;opacity:.23}.reporter,.stages{grid-template-columns:1fr}.stages{gap:4px}.stages li:not(:last-child)::after{content:none}main.wrap{padding-block:28px 45px}}
     @media(max-width:460px){.models{grid-template-columns:1fr}.model{padding:14px}.model h3{font-size:1.47rem}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  
+    .hero-link + .hero-link{margin-left:20px}
+    .portfolio .eyebrow{margin-bottom:8px}.portfolio-intro{max-width:780px;color:var(--muted);margin-bottom:16px!important}
+    .portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.portfolio-card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:17px}
+    .portfolio-card h3{font-size:1.55rem}.portfolio-card>p{font-size:.89rem;color:var(--muted)}.portfolio-card ul{list-style:none;padding:0;margin:0}.portfolio-card li{border-top:1px solid #e8eff1;margin-top:9px;padding-top:8px;font-size:.84rem}.portfolio-card li a{font-weight:700}.portfolio-card li span{display:block;color:var(--muted)}
+    @media(max-width:760px){.portfolio-grid{grid-template-columns:1fr}}
+    @media(max-width:460px){.hero-link + .hero-link{margin-left:0;display:block;margin-top:8px}}
   </style>
 </head>
 <body>
@@ -41,6 +48,7 @@
     <h1>From harvest shocks<br class="hero-break"> to food-system risk</h1>
     <p class="dek">A crop loss starts in a place. Its consequences depend on where production is concentrated, how trade and stocks respond, and what those flows represent in food terms.</p>
     <a class="hero-link" href="#research-map">Explore the model map <span aria-hidden="true">↓</span></a>
+    <a class="hero-link" href="#broader-portfolio">Broader research program <span aria-hidden="true">↓</span></a>
   </div>
 </section>
 <main class="wrap" id="research-map">
@@ -91,6 +99,39 @@
       <li><strong>FoodNutritionDB</strong><span>Calculate calorie equivalents afterward, separately from the simulation.</span></li>
     </ol>
     <p class="qualification">This was a pilot test, not an automated model coupling. The map shows tested connections; the <a href="./software.html">Research Software index</a> covers the broader portfolio.</p>
+  </section>
+  <section class="notes portfolio" id="broader-portfolio" aria-labelledby="portfolio-heading">
+    <p class="eyebrow">Scientific connections · beyond the tested handoffs</p>
+    <h2 id="portfolio-heading">The broader research program</h2>
+    <p class="portfolio-intro">The shared question is how environmental and economic shocks become risks for people, and where decisions can reduce those risks. The projects below address different parts of that question. Their grouping does not imply that they exchange data or run together.</p>
+    <div class="portfolio-grid">
+      <article class="portfolio-card">
+        <h3>What changes on the ground?</h3>
+        <p>Climate and hydrology define exposure. Crop portfolios and landscapes shape how it varies from place to place.</p>
+        <ul>
+          <li><a href="https://github.com/mjpuma/CMIP_RiverBasin">CMIP River Basin</a><span>Climate projections at watershed scale</span></li>
+          <li><a href="https://github.com/mjpuma/SoilWaterFlow">SoilWaterFlow</a> and <a href="https://github.com/mjpuma/SpatialSoilMoisture">Spatial Soil</a><span>Soil water dynamics and spatial variability</span></li>
+          <li><a href="https://github.com/mjpuma/RiverDeltaModel">RiverDeltaModel</a> and <a href="https://github.com/mjpuma/tessera">TESSERA</a><span>Landscape dynamics and crop portfolio diversity, respectively</span></li>
+        </ul>
+      </article>
+      <article class="portfolio-card">
+        <h3>Who is exposed, and how?</h3>
+        <p>The models above trace production and trade. Separate datasets describe historical famines and patterns of mobility without treating either as a direct model output.</p>
+        <ul>
+          <li><a href="https://github.com/mjpuma/faminewatch-datasets">FamineWatch Datasets</a><span>Historical famine evidence</span></li>
+          <li><a href="https://github.com/mjpuma/RolesMigrationRefugees">Migration &amp; Refugee Network Roles</a><span>Countries’ roles in international movement networks</span></li>
+        </ul>
+      </article>
+      <article class="portfolio-card">
+        <h3>What can responders do?</h3>
+        <p>Decision tools examine how humanitarian teams can act under uncertainty and with limited resources.</p>
+        <ul>
+          <li><a href="./software.html#theme-decisions">TherapeuticProvisioning</a><span>Procurement choices for nutrition supplies</span></li>
+          <li><a href="https://github.com/mjpuma/response-choice-atlas">Response Choice Atlas</a><span>Comparison of response options under different conditions</span></li>
+          <li><a href="./HumanitarianNutrition/">Humanitarian Nutrition</a><span>Product specifications and historical procurement evidence</span></li>
+        </ul>
+      </article>
+    </div>
   </section>
 </main>
 <footer>Michael J. Puma · Columbia Climate School &nbsp;·&nbsp; <a href="./index.html">Home</a> &nbsp;·&nbsp; <a href="https://github.com/mjpuma">GitHub</a></footer>
