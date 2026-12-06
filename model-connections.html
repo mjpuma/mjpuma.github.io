@@ -91,7 +91,7 @@
       <p class="eyebrow">01 / Scientific premise</p>
       <h2 id="models-heading">The geography of production is not the geography of risk</h2>
       <p>Watersheds organize the physical exposure to drought and flooding. Countries organize trade and hold stocks. These boundaries rarely coincide. Two harvest losses of the same size can therefore have very different consequences, depending on whether the affected region supplies a major exporter, whether importers have alternatives, and whether stocks can bridge the shortfall.</p>
-      <p>The tools below estimate the size of a harvest loss, locate exposed production, trace changes in trade and domestic use, and identify the water resources that support trade. A tonne of lost crop, a tonne of processed food, and a calorie available for consumption answer different questions. The conversion depends on which question the model is meant to answer.</p>
+      <p>The tools below estimate the size of a harvest loss, locate exposed production, trace changes in trade and domestic use, and identify the water resources that support trade. A metric ton of lost crop, a metric ton of processed food, and a calorie available for consumption answer different questions. The conversion depends on which question the model is meant to answer.</p>
       <p class="foundations">Research foundations: <a href="https://doi.org/10.1088/1748-9326/10/2/024007">Global food-system fragility (Puma et al., 2015)</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.3389/fsufs.2020.00026">Cascading production shocks (Heslin et al., 2020)</a></p>
     </header>
     <figure class="connection-figure" aria-labelledby="figure-title" aria-describedby="figure-caption">
@@ -106,8 +106,8 @@
         <a class="branch" href="#virtual-water"><span class="branch-index">04 / Dependence</span><strong>Virtual Water Trade</strong><span class="branch-data">Shipment mass</span></a>
       </div>
       <div class="figure-destination" id="shared-reporting">
-        <div><p class="eyebrow">Food composition reference</p><h3><a href="./FoodNutritionDB/">FoodNutritionDB</a></h3></div>
-        <p>FoodNutritionDB provides a common reference for relating quantities of food to the energy they contain. That relationship can help define a shock or explain its consequences.<br><a class="small-link" href="https://github.com/mjpuma/FoodNutritionDB/blob/fe397b5b00f0402e2688efc5798130115d51447d/docs/model-energy-reporting.md">Conversion methods</a></p>
+        <div><p class="eyebrow">Food composition and commodity reference</p><h3><a href="./FoodNutritionDB/">FoodNutritionDB</a></h3></div>
+        <p>FoodNutritionDB brings together two kinds of evidence: how much energy a food contains and how it relates to the grain it came from. One measures food energy; the other traces dependence on crop production.<br><a class="small-link" href="./FoodNutritionDB/grain-equivalents.html">Browse grain equivalents</a></p>
       </div>
       <figcaption id="figure-caption">The arrows show how different tools can express selected quantities in terms of food energy. A shipment, a harvest loss, and the food people eat are still different quantities.</figcaption>
     </figure>
@@ -127,21 +127,21 @@
         <div class="model-meta"><span class="number">02</span><p class="eyebrow">Spatial exposure</p></div>
         <h3><a href="https://github.com/mjpuma/WatershedFood">WatershedFood</a></h3>
         <p class="question">How much production is exposed to a basin-scale hazard? Crop output is mapped to watersheds and to the countries they intersect.</p>
-        <p class="handoff"><strong>Reported quantity</strong><br>Paddy tonnes by basin and country, with an explicit milling assumption.</p>
+        <p class="handoff"><strong>Reported quantity</strong><br>Paddy metric tons by basin and country, with an explicit milling assumption.</p>
         <a class="small-link" href="https://github.com/mjpuma/WatershedFood/blob/main/README.md#foodnutritiondb-energy-reporting">Repository instructions</a>
       </article>
       <article class="model" id="food-shock-cascade">
         <div class="model-meta"><span class="number">03</span><p class="eyebrow">Network propagation</p></div>
         <h3><a href="https://github.com/mjpuma/FoodShockCascadeModel">Food Shock Cascade</a></h3>
         <p class="question">Who bears the shortfall after trade and stocks adjust? The model estimates country-level changes in domestic use under specified allocation rules.</p>
-        <p class="handoff"><strong>Reported quantity</strong><br>Modeled loss tonnes. Rice is already milled in these outputs.</p>
+        <p class="handoff"><strong>Reported quantity</strong><br>Modeled loss metric tons. Rice is already milled in these outputs.</p>
         <a class="small-link" href="https://github.com/mjpuma/FoodShockCascadeModel/blob/master/README.md#foodnutritiondb-energy-reporting">Repository instructions</a>
       </article>
       <article class="model" id="virtual-water">
         <div class="model-meta"><span class="number">04</span><p class="eyebrow">Resource dependence</p></div>
         <h3><a href="https://github.com/mjpuma/FoodTradeNetwork">Virtual Water Trade</a></h3>
         <p class="question">Which producing regions and water resources support consumption elsewhere? Bilateral trade reveals dependencies that national production totals obscure.</p>
-        <p class="handoff"><strong>Reported quantity</strong><br>Original shipment tonnes, counted once across water categories. The water volumes are not converted to calories.</p>
+        <p class="handoff"><strong>Reported quantity</strong><br>Original shipment metric tons, counted once across water categories. The water volumes are not converted to calories.</p>
         <a class="small-link" href="https://github.com/mjpuma/FoodTradeNetwork/blob/main/README.md#foodnutritiondb-energy-reporting">Repository instructions</a>
       </article>
     </div>
