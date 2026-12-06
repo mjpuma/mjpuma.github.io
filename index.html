@@ -271,6 +271,33 @@
       line-height: 1.5;    /* was 1.45 */
     }
 
+    .citation-metrics {
+      scroll-margin-top: 9rem;
+      border: 1px solid var(--lgry);
+      border-left: 4px solid var(--cblu);
+      border-radius: 6px;
+      background: white;
+      padding: 18px 22px;
+    }
+    .citation-metrics h2 {
+      font: 400 1.55rem/1.2 'EB Garamond', serif;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+    .citation-metrics dl {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px clamp(18px, 5vw, 54px);
+      margin-bottom: 8px;
+    }
+    .citation-metrics dt { font-size: 0.875rem; }
+    .citation-metrics dd {
+      color: var(--navy);
+      font-size: 1.3rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+
     /* ── TEACHING ── */
     .teaching-grid {
       display: grid;
@@ -457,6 +484,16 @@
       </div>
     </section>
 
+    <section class="citation-metrics" id="citation-metrics" aria-labelledby="citation-metrics-title">
+      <h2 id="citation-metrics-title">Citation Metrics</h2>
+      <dl>
+        <div><dt>Total citations</dt><dd>9,220</dd></div>
+        <div><dt>h-index</dt><dd>38</dd></div>
+        <div><dt>i10-index</dt><dd>55</dd></div>
+      </dl>
+      <p class="paper-desc">December 2026 snapshot. <a href="https://scholar.google.com/citations?user=L4T5olUAAAAJ&amp;hl=en">Current metrics on Google Scholar</a>.</p>
+    </section>
+
     <!-- TEACHING -->
     <section class="fade-in">
       <div class="section-label">Teaching</div>
@@ -485,11 +522,6 @@
         <h2 class="section-title" id="creative-feature-title">Scholar’s Lion in Winter</h2>
         <p>A winter scene at Columbia University, reimagined in the style of a 1930s American travel poster. <a href="./creative.html">Explore the gallery</a>.</p>
       </div>
-    </section>
-    <section aria-labelledby="citation-metrics">
-      <h2 id="citation-metrics">Citation Metrics</h2>
-      <p>9,220 citations &nbsp;·&nbsp; h-index 38 &nbsp;·&nbsp; i10-index 55</p>
-      <p class="paper-desc">December 2026 snapshot. <a href="https://scholar.google.com/citations?user=L4T5olUAAAAJ&amp;hl=en">Current metrics on Google Scholar</a>.</p>
     </section>
   </main>
 
