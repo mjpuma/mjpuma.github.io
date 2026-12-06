@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Research Model Connections | Michael J. Puma</title>
-  <meta name="description" content="A research software map tracing crop shocks, watershed exposure, food trade, and commodity energy reporting.">
+  <meta name="description" content="A research framework for understanding how harvest losses become unequal food-system risks, with four models, shared reporting, and a tested U.S. rice case.">
   <link rel="canonical" href="https://mjpuma.github.io/model-connections.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,19 +14,51 @@
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 'DM Sans',system-ui,sans-serif}a{color:#07547a;text-underline-offset:.18em}a:focus-visible{outline:3px solid #b48a3f;outline-offset:4px}p{margin:0}h1,h2,h3{font-family:'EB Garamond',Georgia,serif;line-height:1.04;font-weight:500;margin:0}
     .wrap,.header-inner{max-width:1136px;margin:auto;padding-inline:32px}.site-header{background:#fff;border-bottom:1px solid var(--line)}.header-inner{min-height:73px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
     .brand{display:inline-flex;align-items:center;gap:10px;color:var(--navy);text-decoration:none;font:600 1.26rem 'EB Garamond',Georgia,serif}.brand span{color:var(--muted)}.header-lion-crop{display:block;position:relative;width:56px;height:40px;overflow:hidden;border-radius:3px;flex-shrink:0}.header-lion{position:absolute;width:91px;height:auto;max-width:none;left:-7px;top:-5px;display:block}nav a,.small-link{font-size:.83rem;font-weight:700}
-    .hero{isolation:isolate;position:relative;overflow:hidden;background:linear-gradient(110deg,#082a40 12%,#073c57 72%,#11596b);color:#fff;border-bottom:4px solid var(--gold)}.contours{position:absolute;z-index:-1;inset:0 0 0 auto;width:min(62vw,780px);height:100%;opacity:.37}.hero-content{padding-block:55px 58px}.eyebrow{font-size:.7rem;letter-spacing:.10em;text-transform:uppercase;font-weight:700;color:#655226}.hero .eyebrow{color:#edd2a0}.hero h1{font-size:clamp(3.05rem,6vw,5.35rem);line-height:.95;letter-spacing:-.023em;max-width:770px;margin:12px 0 17px}.hero .dek{color:#e1edf2;max-width:650px;font-size:clamp(1rem,1.6vw,1.22rem)}.hero-link{display:inline-block;margin-top:22px;color:#e9d1a6;font-size:.87rem;font-weight:700}
+    .hero{isolation:isolate;position:relative;overflow:hidden;background:linear-gradient(110deg,#082a40 12%,#073c57 72%,#11596b);color:#fff;border-bottom:4px solid var(--gold)}.contours{position:absolute;z-index:-1;inset:0 0 0 auto;width:min(62vw,780px);height:100%;opacity:.37}.hero-content{padding-block:55px 58px}.eyebrow{font-size:.7rem;letter-spacing:.10em;text-transform:uppercase;font-weight:700;color:#655226}.hero .eyebrow{color:#edd2a0}.hero h1{font-size:clamp(3.05rem,6vw,5.35rem);line-height:.95;letter-spacing:-.023em;max-width:940px;margin:12px 0 17px}.hero .dek{color:#e1edf2;max-width:650px;font-size:clamp(1rem,1.6vw,1.22rem)}.hero-link{display:inline-block;margin-top:22px;color:#e9d1a6;font-size:.87rem;font-weight:700}
     main.wrap{padding-block:38px 62px}.section-intro{margin-bottom:17px;display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:9px 25px}.section-intro h2,.example h2{font-size:clamp(2.05rem,3.7vw,2.85rem);color:var(--navy)}.section-intro>p{max-width:444px;color:var(--muted);font-size:.94rem}
     .models{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.model{display:flex;flex-direction:column;gap:9px;background:white;border:1px solid var(--line);border-top:3px solid #799eac;border-radius:8px;padding:16px;min-width:0}.model-meta{display:flex;align-items:center;gap:8px}.number{font-variant-numeric:tabular-nums;font-size:.76rem;color:#426878;font-weight:700}.model h3{font-size:1.52rem}.model h3 a{color:var(--navy);text-decoration:none}.model h3 a:hover{text-decoration:underline}.question{font-size:.9rem;color:var(--ink)}.handoff{border-top:1px solid #e8eff1;padding-top:9px;margin-top:auto;color:var(--muted);font-size:.81rem}.handoff strong{color:var(--navy)}.small-link{display:inline-block;align-self:flex-start}
-    .junction{display:grid;place-items:center;position:relative;min-height:46px;color:#365969}.junction::before{content:"";height:100%;position:absolute;left:50%;border-left:1px solid #9eb9c2}.junction span{position:relative;padding:2px 10px;background:var(--paper);font-size:.78rem;font-weight:700}
-    .reporter{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:13px 34px;align-items:center;background:#e9f1f2;border:1px solid #ccdee3;border-left:4px solid #a97f46;border-radius:8px;padding:21px 23px}.reporter h3{font-size:2.15rem;color:var(--navy);margin:3px 0 8px}.reporter .eyebrow{color:#48616a}.reporter .copy{color:#385360;font-size:.92rem}
     .example{margin-top:35px;padding-top:26px;border-top:1px solid var(--line)}.example .eyebrow{margin-bottom:6px}.example h2{margin-bottom:14px}.stages{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:23px}.stages li{padding:12px 14px 12px 15px;border-left:2px solid #a2bcc5;position:relative;min-width:0}.stages li:not(:last-child)::after{content:"→";position:absolute;right:-17px;top:13px;color:#6c8a96}.stages strong{display:block;color:var(--navy);font-size:.94rem}.stages span{font-size:.86rem;color:var(--muted)}.qualification{margin-top:12px;color:var(--muted);font-size:.84rem}
     footer{background:var(--navy);color:#d4e6ef;text-align:center;padding:26px 16px;font-size:.84rem}footer a{color:#d4e6ef}
     @media(max-width:900px){.models{grid-template-columns:repeat(2,minmax(0,1fr))}}
-    @media(max-width:620px){.wrap,.header-inner{padding-inline:20px}.hero-content{padding-block:38px 42px}.hero h1{font-size:clamp(2.45rem,11vw,3.05rem);text-wrap:balance}.hero-break{display:none}.header-inner{padding-block:8px}.contours{width:100%;opacity:.23}.reporter,.stages{grid-template-columns:1fr}.stages{gap:4px}.stages li:not(:last-child)::after{content:none}main.wrap{padding-block:28px 45px}}
+    @media(max-width:620px){.wrap,.header-inner{padding-inline:20px}.hero-content{padding-block:38px 42px}.hero h1{font-size:clamp(2.45rem,11vw,3.05rem);text-wrap:balance}.hero-break{display:none}.header-inner{padding-block:8px}.contours{width:100%;opacity:.23}.stages{grid-template-columns:1fr}.stages{gap:4px}.stages li:not(:last-child)::after{content:none}main.wrap{padding-block:28px 45px}}
     @media(max-width:460px){.models{grid-template-columns:1fr}.model{padding:14px}.model h3{font-size:1.47rem}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   
     .hero-link + .hero-link{margin-left:20px}
+    .hero .dek{max-width:710px}
+    .research-intro{max-width:850px;margin-bottom:24px}
+    .research-intro h2,.portfolio h2{font-size:clamp(2.05rem,4.1vw,3.1rem);color:var(--navy);margin:7px 0 13px;text-wrap:balance}
+    .research-intro>p:not(.eyebrow){max-width:800px;margin-top:10px;color:var(--muted)}
+    .research-intro .foundations{font-size:.82rem;padding-top:4px}
+    .foundations span{padding:0 .2em}
+    .connection-figure{margin:0 0 35px;border:1px solid #c4d6de;border-radius:14px;background:linear-gradient(145deg,#fff,#e9f1f3);padding:clamp(16px,3.4vw,30px)}
+    .figure-heading h3{font-size:clamp(1.65rem,3.4vw,2.55rem);color:var(--navy);margin:6px 0 17px}
+    .figure-branches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding-bottom:34px}
+    .branch{display:flex;flex-direction:column;gap:4px;position:relative;min-width:0;text-decoration:none;background:#fff;border:1px solid #c0d2db;border-top:3px solid #7595a5;border-radius:6px;padding:12px 10px;line-height:1.22;color:var(--navy)}
+    .branch:hover{border-color:#36697d;background:#f8fbfc}
+    .branch strong{font-size:clamp(.92rem,1.45vw,1.08rem);display:block}
+    .branch-index{color:#425d69;text-transform:uppercase;letter-spacing:.06em;font-size:.66rem;font-weight:700}
+    .branch-data{color:#465e6a;font-size:.8rem}
+    .branch::before,.branch::after{position:absolute;content:"";display:block;pointer-events:none}
+    .branch::before{width:1px;height:25px;background:#50788c;left:50%;top:calc(100% + 1px)}
+    .branch::after{width:7px;height:7px;border-right:1px solid #50788c;border-bottom:1px solid #50788c;left:calc(50% - 3px);top:calc(100% + 19px);transform:rotate(45deg)}
+    .figure-destination{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);align-items:center;gap:12px 25px;border-radius:8px;background:#0b354d;color:#ebf4f7;padding:14px clamp(13px,2.6vw,23px)}
+    .figure-destination .eyebrow{color:#f0d18e}.figure-destination h3{font-size:clamp(1.65rem,3vw,2.22rem);margin:3px 0}
+    .figure-destination a{color:#e8f5fb}.figure-destination p:not(.eyebrow){font-size:.87rem}
+    figcaption{font-size:.82rem;color:#39535f;margin-top:12px;max-width:800px}
+    .analytical h2{font-size:clamp(1.85rem,3.3vw,2.6rem)}
+    .section-dek{max-width:775px;color:var(--muted);margin:-3px 0 15px}
+    .portfolio{border-top:1px solid var(--line);margin-top:34px;padding-top:25px}
+    .portfolio-card>p{margin-top:5px}
+    @media(max-width:710px){
+      .figure-branches{grid-template-columns:1fr;gap:8px;padding:0 29px 20px 0;position:relative}
+      .figure-branches::after{content:"";position:absolute;right:6px;top:22px;bottom:4px;border-right:1px solid #50788c}
+      .figure-branches::before{content:"";position:absolute;right:3px;bottom:4px;width:6px;height:6px;border-right:1px solid #50788c;border-bottom:1px solid #50788c;transform:rotate(45deg)}
+      .branch{gap:3px;padding:8px 10px;border-top-width:1px;border-left:3px solid #7595a5}
+      .branch::before{width:19px;height:1px;left:auto;right:-20px;top:50%}
+      .branch::after{left:auto;right:-20px;top:calc(50% - 3px);transform:rotate(-45deg);width:6px;height:6px}
+      .figure-destination{grid-template-columns:1fr;gap:6px}
+    }
     .portfolio .eyebrow{margin-bottom:8px}.portfolio-intro{max-width:780px;color:var(--muted);margin-bottom:16px!important}
     .portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.portfolio-card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:17px}
     .portfolio-card h3{font-size:1.55rem}.portfolio-card>p{font-size:.89rem;color:var(--muted)}.portfolio-card ul{list-style:none;padding:0;margin:0}.portfolio-card li{border-top:1px solid #e8eff1;margin-top:9px;padding-top:8px;font-size:.84rem}.portfolio-card li a{font-weight:700}.portfolio-card li span{display:block;color:var(--muted)}
@@ -45,69 +77,89 @@
   <svg class="contours" viewBox="0 0 760 470" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#a9dcde" stroke-width="1.1" aria-hidden="true" focusable="false"><path d="M-140 558 C-76 403 144 435 192 287 S180 3 383 -56"/><path d="M-115 558 C-51 403 173 435 216 287 S204 3 405 -56"/><path d="M-90 558 C-26 403 202 435 240 287 S228 3 427 -56"/><path d="M-65 558 C-1 403 231 435 264 287 S252 3 449 -56"/><path d="M-40 558 C24 403 260 435 288 287 S276 3 471 -56"/><path d="M-15 558 C49 403 289 435 312 287 S300 3 493 -56"/><path d="M10 558 C74 403 318 435 336 287 S324 3 515 -56"/><path d="M35 558 C99 403 347 435 360 287 S348 3 537 -56"/><path d="M60 558 C124 403 376 435 384 287 S372 3 559 -56"/><path d="M85 558 C149 403 405 435 408 287 S396 3 581 -56"/><path d="M110 558 C174 403 434 435 432 287 S420 3 603 -56"/><path d="M135 558 C199 403 463 435 456 287 S444 3 625 -56"/></svg>
   <div class="wrap hero-content">
     <p class="eyebrow">Research model connections</p>
-    <h1>From harvest shocks<br class="hero-break"> to food-system risk</h1>
-    <p class="dek">A crop loss starts in a place. Its consequences depend on where production is concentrated, how trade and stocks respond, and what those flows represent in food terms.</p>
+    <h1>How harvest shocks<br class="hero-break"> become food-system risks</h1>
+    <p class="dek">A harvest failure is local; its consequences need not be. Trade and stocks can absorb a loss or shift it elsewhere. The central question is not only how much food is lost, but who bears the loss and why.</p>
     <a class="hero-link" href="#research-map">Explore the model map <span aria-hidden="true">↓</span></a>
     <a class="hero-link" href="#broader-portfolio">Broader research program <span aria-hidden="true">↓</span></a>
   </div>
 </section>
 <main class="wrap" id="research-map">
   <section aria-labelledby="models-heading">
-    <div class="section-intro"><h2 id="models-heading">Four lenses on the same system</h2><p>Each tool answers a different question. The connection is in how selected results are reported, not in a common solver.</p></div>
+    <header class="research-intro">
+      <p class="eyebrow">01 / Scientific premise</p>
+      <h2 id="models-heading">The geography of production is not the geography of risk</h2>
+      <p>Watersheds organize the physical exposure to drought and flooding. Countries organize trade and hold stocks. These boundaries rarely coincide. Two harvest losses of the same size can therefore have very different consequences, depending on whether the affected region supplies a major exporter, whether importers have alternatives, and whether stocks can bridge the shortfall.</p>
+      <p>The research separates four questions: how large the disruption is, where production is exposed, how a shortfall moves through trade, and which water resources that trade depends on. Each requires a different unit of analysis. Keeping those distinctions visible makes it possible to test the links rather than assume them.</p>
+      <p class="foundations">Research foundations: <a href="https://doi.org/10.1088/1748-9326/10/2/024007">Global food-system fragility (Puma et al., 2015)</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.3389/fsufs.2020.00026">Cascading production shocks (Heslin et al., 2020)</a></p>
+    </header>
+    <figure class="connection-figure" aria-labelledby="figure-title" aria-describedby="figure-caption">
+      <div class="figure-heading">
+        <p class="eyebrow">Figure 01 / Shared measurement</p>
+        <h3 id="figure-title">Four independent tools, one reporting convention</h3>
+      </div>
+      <div class="figure-branches">
+        <a class="branch" href="#ag-richter"><span class="branch-index">01 / Magnitude</span><strong>AgRichter Scale</strong><span class="branch-data">National production</span></a>
+        <a class="branch" href="#watershed-food"><span class="branch-index">02 / Exposure</span><strong>WatershedFood</strong><span class="branch-data">Basin–country output</span></a>
+        <a class="branch" href="#food-shock-cascade"><span class="branch-index">03 / Propagation</span><strong>Food Shock Cascade</strong><span class="branch-data">Modeled losses</span></a>
+        <a class="branch" href="#virtual-water"><span class="branch-index">04 / Dependence</span><strong>Virtual Water Trade</strong><span class="branch-data">Shipment mass</span></a>
+      </div>
+      <div class="figure-destination" id="shared-reporting">
+        <div><p class="eyebrow">Shared reporting layer</p><h3><a href="./FoodNutritionDB/">FoodNutritionDB</a></h3></div>
+        <p>Selected quantities are expressed as commodity energy equivalents. Each conversion records the food form, reference factor, and any processing assumption.<br><a class="small-link" href="https://github.com/mjpuma/FoodNutritionDB/blob/fe397b5b00f0402e2688efc5798130115d51447d/docs/model-energy-reporting.md">Versioned reporting method</a></p>
+      </div>
+      <figcaption id="figure-caption">Arrows show reporting paths, not coupled simulations. A common unit does not make production, shipment, and loss quantities interchangeable or additive. Commodity energy is not dietary intake.</figcaption>
+    </figure>
+    <div class="section-intro analytical"><h2 id="tools-heading">What each tool identifies</h2><p>What the model explains is not always what it passes to the reporting layer.</p></div>
     <div class="models">
-      <article class="model">
-        <div class="model-meta"><span class="number">01</span><p class="eyebrow">Size the shock</p></div>
+      <article class="model" id="ag-richter">
+        <div class="model-meta"><span class="number">01</span><p class="eyebrow">Shock magnitude</p></div>
         <h3><a href="https://github.com/mjpuma/AgRichterScale">AgRichter Scale</a></h3>
-        <p class="question">Characterizes the magnitude of agricultural production disruptions.</p>
-        <p class="handoff"><strong>To the reporter</strong><br>Reported national wheat and maize production. Historical event losses already expressed in kcal stay separate.</p>
-        <a class="small-link" href="https://github.com/mjpuma/AgRichterScale/blob/main/README.md#foodnutritiondb-energy-reporting">Repository instructions <span aria-hidden="true">↗︎</span></a>
+        <p class="question">How large was a production disruption? An event-scale measure establishes the size of the shock before trade and stock responses.</p>
+        <p class="handoff"><strong>Reported quantity</strong><br>National wheat and maize production provides context. Historical event losses already expressed in kcal stay separate.</p>
+        <a class="small-link" href="https://github.com/mjpuma/AgRichterScale/blob/main/README.md#foodnutritiondb-energy-reporting">Repository instructions</a>
       </article>
-      <article class="model">
-        <div class="model-meta"><span class="number">02</span><p class="eyebrow">Locate the exposure</p></div>
+      <article class="model" id="watershed-food">
+        <div class="model-meta"><span class="number">02</span><p class="eyebrow">Spatial exposure</p></div>
         <h3><a href="https://github.com/mjpuma/WatershedFood">WatershedFood</a></h3>
-        <p class="question">Measures how much crop production sits inside a watershed and within each country it crosses.</p>
-        <p class="handoff"><strong>To the reporter</strong><br>Basin–country paddy tonnes, converted with an explicit milling scenario.</p>
-        <a class="small-link" href="https://github.com/mjpuma/WatershedFood/blob/main/README.md#foodnutritiondb-energy-reporting">Repository instructions <span aria-hidden="true">↗︎</span></a>
+        <p class="question">How much production is exposed to a basin-scale hazard? Crop output is mapped to watersheds and to the countries they intersect.</p>
+        <p class="handoff"><strong>Reported quantity</strong><br>Paddy tonnes by basin and country, with an explicit milling assumption.</p>
+        <a class="small-link" href="https://github.com/mjpuma/WatershedFood/blob/main/README.md#foodnutritiondb-energy-reporting">Repository instructions</a>
       </article>
-      <article class="model">
-        <div class="model-meta"><span class="number">03</span><p class="eyebrow">Trace the cascade</p></div>
+      <article class="model" id="food-shock-cascade">
+        <div class="model-meta"><span class="number">03</span><p class="eyebrow">Network propagation</p></div>
         <h3><a href="https://github.com/mjpuma/FoodShockCascadeModel">Food Shock Cascade</a></h3>
-        <p class="question">Tracks how a harvest loss propagates through national trade, stocks, and domestic use.</p>
-        <p class="handoff"><strong>To the reporter</strong><br>Modeled losses in tonnes. FSC’s rice output is already milled.</p>
-        <a class="small-link" href="https://github.com/mjpuma/FoodShockCascadeModel/blob/master/README.md#foodnutritiondb-energy-reporting">Repository instructions <span aria-hidden="true">↗︎</span></a>
+        <p class="question">Who bears the shortfall after trade and stocks adjust? The model estimates country-level changes in domestic use under specified allocation rules.</p>
+        <p class="handoff"><strong>Reported quantity</strong><br>Modeled loss tonnes. Rice is already milled in these outputs.</p>
+        <a class="small-link" href="https://github.com/mjpuma/FoodShockCascadeModel/blob/master/README.md#foodnutritiondb-energy-reporting">Repository instructions</a>
       </article>
-      <article class="model">
-        <div class="model-meta"><span class="number">04</span><p class="eyebrow">Trace resource dependence</p></div>
+      <article class="model" id="virtual-water">
+        <div class="model-meta"><span class="number">04</span><p class="eyebrow">Resource dependence</p></div>
         <h3><a href="https://github.com/mjpuma/FoodTradeNetwork">Virtual Water Trade</a></h3>
-        <p class="question">Connects agricultural shipments to the water used to produce what is traded.</p>
-        <p class="handoff"><strong>To the reporter</strong><br>Original shipment tonnes, counted once across water categories.</p>
-        <a class="small-link" href="https://github.com/mjpuma/FoodTradeNetwork/blob/main/README.md#foodnutritiondb-energy-reporting">Repository instructions <span aria-hidden="true">↗︎</span></a>
+        <p class="question">Which producing regions and water resources support consumption elsewhere? Bilateral trade reveals dependencies that national production totals obscure.</p>
+        <p class="handoff"><strong>Reported quantity</strong><br>Original shipment tonnes, counted once across water categories. The water volumes are not converted to calories.</p>
+        <a class="small-link" href="https://github.com/mjpuma/FoodTradeNetwork/blob/main/README.md#foodnutritiondb-energy-reporting">Repository instructions</a>
       </article>
-    </div>
-    <div class="junction"><span>Selected outputs ↓</span></div>
-    <div class="reporter">
-      <div><p class="eyebrow">Shared reporting layer</p><h3><a href="./FoodNutritionDB/">FoodNutritionDB</a></h3><a class="small-link" href="https://github.com/mjpuma/FoodNutritionDB/blob/fe397b5b00f0402e2688efc5798130115d51447d/docs/model-energy-reporting.md">Versioned reporting code <span aria-hidden="true">↗︎</span></a></div>
-      <p class="copy">Converts selected quantities to illustrative calorie equivalents, with the commodity form, source record, and conversion stated. Each model keeps its own inputs and logic. These reports do not estimate what people eat.</p>
     </div>
   </section>
-  <section class="example" aria-labelledby="handoff-heading">
-    <p class="eyebrow">One tested handoff · U.S. rice</p>
-    <h2 id="handoff-heading">How a harvest loss moves through the tools</h2>
+  <section class="example" id="rice-handoff" aria-labelledby="handoff-heading">
+    <p class="eyebrow">02 / Worked example · U.S. rice</p>
+    <h2 id="handoff-heading">From basin exposure to a national trade shock</h2>
+    <p class="section-dek">A watershed can identify rice production exposed to a hazard, but a national trade model needs a shock in the same units as its trade network. A hypothetical Mississippi Basin loss tests that translation.</p>
     <ol class="stages">
-      <li><strong>WatershedFood</strong><span>Hypothesize a 10% paddy harvest loss in the Mississippi Basin.</span></li>
-      <li><strong>Food Shock Cascade</strong><span>Apply about 377,000 tonnes of milled-rice loss to the 2020 trade network.</span></li>
-      <li><strong>FoodNutritionDB</strong><span>Calculate calorie equivalents afterward, separately from the simulation.</span></li>
+      <li><strong>WatershedFood</strong><span>Apply a hypothetical 10% loss to paddy production in the U.S. portion of the Mississippi Basin.</span></li>
+      <li><strong>Food Shock Cascade</strong><span>Apply the model’s 0.67 milling factor once. The resulting loss, about 377,000 tonnes of milled rice, enters the 2020 trade network.</span></li>
+      <li><strong>FoodNutritionDB</strong><span>Express selected modeled losses as energy equivalents after the run. Reporting does not alter the cascade.</span></li>
     </ol>
-    <p class="qualification">This was a pilot test, not an automated model coupling. The map shows tested connections; the <a href="./software.html">Research Software index</a> covers the broader portfolio.</p>
+    <p class="qualification"><strong>What this demonstrates:</strong> A basin-scale production estimate can be passed to a national trade simulation when the reporting year and commodity form are explicit. The pilot does not establish the effects of an observed disaster, and the handoff is not automated.</p>
   </section>
   <section class="notes portfolio" id="broader-portfolio" aria-labelledby="portfolio-heading">
-    <p class="eyebrow">Scientific connections · beyond the tested handoffs</p>
-    <h2 id="portfolio-heading">The broader research program</h2>
-    <p class="portfolio-intro">The shared question is how environmental and economic shocks become risks for people, and where decisions can reduce those risks. The projects below address different parts of that question. Their grouping does not imply that they exchange data or run together.</p>
+    <p class="eyebrow">03 / Broader research program</p>
+    <h2 id="portfolio-heading">From physical exposure to human consequences</h2>
+    <p class="portfolio-intro">A national shortfall is not in itself evidence of household food insecurity, displacement, or famine. Related projects extend the inquiry on either side of the trade models: toward the physical origins of exposure, the historical evidence on human consequences, and the decisions institutions can make. These are scientific connections, not software integrations.</p>
     <div class="portfolio-grid">
       <article class="portfolio-card">
-        <h3>What changes on the ground?</h3>
-        <p>Climate and hydrology define exposure. Crop portfolios and landscapes shape how it varies from place to place.</p>
+        <h3>Where does exposure come from?</h3>
+        <p>Climate and hydrology shape the hazard. Landscapes and crop portfolios determine which production is in its path.</p>
         <ul>
           <li><a href="https://github.com/mjpuma/CMIP_RiverBasin">CMIP River Basin</a><span>Climate projections at watershed scale</span></li>
           <li><a href="https://github.com/mjpuma/SoilWaterFlow">SoilWaterFlow</a> and <a href="https://github.com/mjpuma/SpatialSoilMoisture">Spatial Soil</a><span>Soil water dynamics and spatial variability</span></li>
@@ -115,16 +167,16 @@
         </ul>
       </article>
       <article class="portfolio-card">
-        <h3>Who is exposed, and how?</h3>
-        <p>The models above trace production and trade. Separate datasets describe historical famines and patterns of mobility without treating either as a direct model output.</p>
+        <h3>What do historical records show?</h3>
+        <p>Famine records and mobility data describe outcomes and patterns that cannot be read off a trade balance.</p>
         <ul>
           <li><a href="https://github.com/mjpuma/faminewatch-datasets">FamineWatch Datasets</a><span>Historical famine evidence</span></li>
           <li><a href="https://github.com/mjpuma/RolesMigrationRefugees">Migration &amp; Refugee Network Roles</a><span>Countries’ roles in international movement networks</span></li>
         </ul>
       </article>
       <article class="portfolio-card">
-        <h3>What can responders do?</h3>
-        <p>Decision tools examine how humanitarian teams can act under uncertainty and with limited resources.</p>
+        <h3>Which responses are feasible?</h3>
+        <p>Procurement and response tools ask which options are feasible under operational constraints, not simply which shocks are largest.</p>
         <ul>
           <li><a href="./software.html#theme-decisions">TherapeuticProvisioning</a><span>Procurement choices for nutrition supplies</span></li>
           <li><a href="https://github.com/mjpuma/response-choice-atlas">Response Choice Atlas</a><span>Comparison of response options under different conditions</span></li>
