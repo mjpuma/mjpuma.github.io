@@ -80,7 +80,7 @@
     <p class="eyebrow">Research model connections</p>
     <h1>From harvest shocks<br class="hero-break"> to crisis decisions</h1>
     <p class="dek"><strong>Who bears a food shortage, and why?</strong> Where crops fail matters. So does what people do next: governments can release grain stocks or restrict exports, shifting the effects of a local shock.</p>
-    <p class="dek">These models trace how harvest losses spread under specified trade and stock rules. The broader research asks how people and institutions choose those responses under stress. Game theory and quantum-inspired probability are possible approaches to that question, not features of the models shown here.</p>
+    <p class="dek">The models trace how a disruption spreads through trade and stocks. The broader research asks how people and institutions interpret warning signals, anticipate one another’s actions, and change course under stress. Game theory and quantum-inspired probability offer ways to formulate those questions.</p>
     <a class="hero-link" href="#research-map">Explore the model map <span aria-hidden="true">↓</span></a>
     <a class="hero-link" href="#broader-portfolio">Broader research program <span aria-hidden="true">↓</span></a>
   </div>
@@ -107,13 +107,12 @@
       </div>
       <div class="figure-destination" id="shared-reporting">
         <div><p class="eyebrow">Food composition reference</p><h3><a href="./FoodNutritionDB/">FoodNutritionDB</a></h3></div>
-        <p><strong>After a run:</strong> FoodNutritionDB expresses selected outputs as calorie equivalents. The conversion records the food form, reference factor, and any processing assumption. It does not change the simulation.<br><a class="small-link" href="https://github.com/mjpuma/FoodNutritionDB/blob/fe397b5b00f0402e2688efc5798130115d51447d/docs/model-energy-reporting.md">Versioned reporting method</a></p>
+        <p>FoodNutritionDB provides a common reference for relating quantities of food to the energy they contain. That relationship can help define a shock or explain its consequences.<br><a class="small-link" href="https://github.com/mjpuma/FoodNutritionDB/blob/fe397b5b00f0402e2688efc5798130115d51447d/docs/model-energy-reporting.md">Conversion methods</a></p>
       </div>
-      <figcaption id="figure-caption">The arrows show conversions after a run, not links between models. A common unit does not make production, shipments, and losses interchangeable. These calorie equivalents do not measure dietary intake.</figcaption>
+      <figcaption id="figure-caption">The arrows show how different tools can express selected quantities in terms of food energy. A shipment, a harvest loss, and the food people eat are still different quantities.</figcaption>
     </figure>
-    <aside class="nutrition-next" aria-label="Converting model inputs">
-      <p><strong>Before a run: two different conversions.</strong> Bread to calories estimates the food energy lost. Bread to flour to wheat equivalent estimates the amount of wheat needed to make it. The <a href="https://doi.org/10.1038/nature21403">groundwater depletion study</a> used this second kind of conversion: it mapped processed trade to primary-crop mass before estimating the depletion embedded in trade.</p>
-      <p><strong>What is tested:</strong> The annual Food Shock Cascade verification ran in tonnes. Older scenarios used already-converted kilocalorie inputs. Building new calorie-based inputs from FoodNutritionDB and testing a processed-food shock are separate steps, not part of the annual verification.</p>
+    <aside class="nutrition-next" aria-label="Food energy and crop dependence">
+      <p><strong>The same food can answer two different questions.</strong> Bread’s calories tell us how much food energy is at stake in a disruption. Tracing bread back to flour and wheat tells us what production it depends on. The <a href="https://doi.org/10.1038/nature21403">groundwater depletion study</a> used this second perspective to trace water dependence through trade.</p>
     </aside>
     <div class="section-intro analytical"><h2 id="tools-heading">What each tool identifies</h2><p>What the model explains is not always the quantity converted to calories.</p></div>
     <div class="models">
@@ -150,13 +149,13 @@
   <section class="example" id="rice-handoff" aria-labelledby="handoff-heading">
     <p class="eyebrow">02 / Worked example · U.S. rice</p>
     <h2 id="handoff-heading">From basin exposure to a national trade shock</h2>
-    <p class="section-dek">A watershed can identify rice production exposed to a hazard, but a national trade model needs a shock in the same units as its trade network. A hypothetical Mississippi Basin loss tests that translation.</p>
+    <p class="section-dek">Take a hypothetical rice harvest loss in the Mississippi Basin. The basin locates the disruption; trade and stocks determine where a shortfall might be felt.</p>
     <ol class="stages">
-      <li><strong>WatershedFood</strong><span>Apply a hypothetical 10% loss to paddy production in the U.S. portion of the Mississippi Basin.</span></li>
-      <li><strong>Food Shock Cascade</strong><span>Apply the model’s 0.67 milling factor once. The resulting loss, about 377,000 tonnes of milled rice, enters the 2020 trade network.</span></li>
-      <li><strong>FoodNutritionDB</strong><span>Express selected modeled losses as energy equivalents after the run. Reporting does not alter the cascade.</span></li>
+      <li><strong>WatershedFood</strong><span>Locate the rice production exposed to a harvest shock in the U.S. portion of the basin.</span></li>
+      <li><strong>Food Shock Cascade</strong><span>Ask how a loss of milled rice might spread through the trade network as countries draw stocks and adjust shipments.</span></li>
+      <li><strong>FoodNutritionDB</strong><span>Express the resulting shortfall in terms of food energy, without assuming who can afford or access the remaining supply.</span></li>
     </ol>
-    <p class="qualification"><strong>What this demonstrates:</strong> A basin-scale production estimate can be passed to a national trade simulation when the reporting year and commodity form are explicit. The simulation ran in tonnes of milled rice, not calories. It did not reproduce an observed disaster, and the handoff is not automated.</p>
+    <p class="qualification">The next research question is behavioral: when do governments release reserves, hold them back, or restrict exports, and how do those choices shift the burden?</p>
   </section>
   <section class="notes portfolio" id="broader-portfolio" aria-labelledby="portfolio-heading">
     <p class="eyebrow">03 / Broader research program</p>
