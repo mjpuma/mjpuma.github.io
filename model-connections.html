@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Research Model Connections | Michael J. Puma</title>
-  <meta name="description" content="Michael J. Puma’s research on how harvest failures spread, how people make decisions during crises, and what early warning and humanitarian response can do.">
+  <meta name="description" content="Research tools for tracing food crises and a foundation for studying how people and institutions make decisions under stress.">
   <link rel="canonical" href="https://mjpuma.github.io/model-connections.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -79,26 +79,25 @@
   <div class="wrap hero-content">
     <p class="eyebrow">Research model connections</p>
     <h1>From harvest shocks<br class="hero-break"> to crisis decisions</h1>
-    <p class="dek">I study how a crop failure becomes a food crisis. A government that restricts exports may protect its own grain supply and leave its trading partners short. A harvest shock has consequences well beyond the place where it starts.</p>
-    <p class="dek">Studying how shocks travel through trade led me to a question I hadn’t started with: how do people decide when past experience is a poor guide? A government may have to act on a warning before it knows what its trading partners will do. I’m exploring game theory for those strategic choices and quantum-inspired probability for cases where the order of information changes people’s judgment.</p>
-    <p class="dek">I like working on the theory, and I like building tools people can use. In Haiti, I want to help responders answer practical questions: how much time does a warning give them, what supplies can they buy, and when could they get them where they’re needed?</p>
-    <a class="hero-link" href="#research-map">See the models <span aria-hidden="true">↓</span></a>
-    <a class="hero-link" href="#broader-portfolio">Evidence and response <span aria-hidden="true">↓</span></a>
+    <p class="dek"><strong>Who bears a food shortage, and why?</strong> Where crops fail matters. So does what people do next: governments can release grain stocks or restrict exports, shifting the effects of a local shock.</p>
+    <p class="dek">The models trace how a disruption spreads through trade and stocks. The broader research asks how people and institutions interpret warning signals, anticipate one another’s actions, and change course under stress. Game theory and quantum-inspired probability offer ways to formulate those questions.</p>
+    <a class="hero-link" href="#research-map">Explore the model map <span aria-hidden="true">↓</span></a>
+    <a class="hero-link" href="#broader-portfolio">Broader research program <span aria-hidden="true">↓</span></a>
   </div>
 </section>
 <main class="wrap" id="research-map">
   <section aria-labelledby="models-heading">
     <header class="research-intro">
       <p class="eyebrow">01 / Scientific premise</p>
-      <h2 id="models-heading">Where a harvest fails and where the shortage falls</h2>
-      <p>A drought or flood can affect several countries in a river basin, but stocks and trade are managed largely at the national level. An importer can face a shortage even when its own harvest is fine, especially if it buys heavily from one affected exporter.</p>
-      <p>The models below follow those connections. They let me compare what happens when governments make different choices about exports and reserves. That gives me a starting point for testing explanations of why those choices change in a crisis.</p>
-      <p class="foundations">Earlier studies: <a href="https://doi.org/10.1088/1748-9326/10/2/024007">Global food-system fragility (Puma et al., 2015)</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.3389/fsufs.2020.00026">Cascading production shocks (Heslin et al., 2020)</a></p>
+      <h2 id="models-heading">The geography of production is not the geography of risk</h2>
+      <p>Watersheds organize the physical exposure to drought and flooding. Countries organize trade and hold stocks. These boundaries rarely coincide. Two harvest losses of the same size can therefore have very different consequences, depending on whether the affected region supplies a major exporter, whether importers have alternatives, and whether stocks can bridge the shortfall.</p>
+      <p>The tools below estimate the size of a harvest loss, locate exposed production, trace changes in trade and domestic use, and identify the water resources that support trade. A metric ton of lost crop, a metric ton of processed food, and a calorie available for consumption answer different questions. The conversion depends on which question the model is meant to answer.</p>
+      <p class="foundations">Research foundations: <a href="https://doi.org/10.1088/1748-9326/10/2/024007">Global food-system fragility (Puma et al., 2015)</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.3389/fsufs.2020.00026">Cascading production shocks (Heslin et al., 2020)</a></p>
     </header>
     <figure class="connection-figure" aria-labelledby="figure-title" aria-describedby="figure-caption">
       <div class="figure-heading">
-        <p class="eyebrow">Figure 01 / Comparing quantities</p>
-        <h3 id="figure-title">From crop mass to food energy</h3>
+        <p class="eyebrow">Figure 01 / Converting model results</p>
+        <h3 id="figure-title">A shared reference for food energy</h3>
       </div>
       <div class="figure-branches">
         <a class="branch" href="#ag-richter"><span class="branch-index">01 / Magnitude</span><strong>AgRichter Scale</strong><span class="branch-data">National production</span></a>
@@ -107,85 +106,85 @@
         <a class="branch" href="#virtual-water"><span class="branch-index">04 / Dependence</span><strong>Virtual Water Trade</strong><span class="branch-data">Shipment mass</span></a>
       </div>
       <div class="figure-destination" id="shared-reporting">
-        <div><p class="eyebrow">Food composition and crop conversion</p><h3><a href="./FoodNutritionDB/">FoodNutritionDB</a></h3></div>
-        <p>FoodNutritionDB records both the energy in a food and the factors used to trace processed products back to primary crops.<br><a class="small-link" href="./FoodNutritionDB/grain-equivalents.html">Browse grain equivalents</a></p>
+        <div><p class="eyebrow">Food composition and commodity reference</p><h3><a href="./FoodNutritionDB/">FoodNutritionDB</a></h3></div>
+        <p>FoodNutritionDB brings together two kinds of evidence: how much energy a food contains and how it relates to the grain it came from. One measures food energy; the other traces dependence on crop production.<br><a class="small-link" href="./FoodNutritionDB/grain-equivalents.html">Browse grain equivalents</a></p>
       </div>
-      <figcaption id="figure-caption">The arrows show where a model output can be expressed in calories. The underlying numbers still refer to different things: harvests, shipments, or modeled shortfalls.</figcaption>
+      <figcaption id="figure-caption">The arrows show how different tools can express selected quantities in terms of food energy. A shipment, a harvest loss, and the food people eat are still different quantities.</figcaption>
     </figure>
     <aside class="nutrition-next" aria-label="Food energy and crop dependence">
-      <p>A metric ton of bread has a calorie content. It also takes a certain amount of wheat to produce. In the <a href="https://doi.org/10.1038/nature21403">groundwater depletion study</a>, we traced traded products back to crops so we could estimate the groundwater used to grow them.</p>
+      <p><strong>The same food can answer two different questions.</strong> Bread’s calories tell us how much food energy is at stake in a disruption. Tracing bread back to flour and wheat tells us what production it depends on. The <a href="https://doi.org/10.1038/nature21403">groundwater depletion study</a> used this second perspective to trace water dependence through trade.</p>
     </aside>
-    <div class="section-intro analytical"><h2 id="tools-heading">What each model measures</h2></div>
+    <div class="section-intro analytical"><h2 id="tools-heading">What each tool identifies</h2><p>What the model explains is not always the quantity converted to calories.</p></div>
     <div class="models">
       <article class="model" id="ag-richter">
         <div class="model-meta"><span class="number">01</span><p class="eyebrow">Shock magnitude</p></div>
         <h3><a href="https://github.com/mjpuma/AgRichterScale">AgRichter Scale</a></h3>
-        <p class="question">Estimates how much agricultural production an event can disrupt, before trade and stocks come into play.</p>
-        <p class="handoff"><strong>Reported quantity</strong><br>National wheat and maize production. Historical loss estimates already in calories are kept separate.</p>
+        <p class="question">How large was a production disruption? An event-scale measure establishes the size of the shock before trade and stock responses.</p>
+        <p class="handoff"><strong>Reported quantity</strong><br>National wheat and maize production provides context. Historical event losses already expressed in kcal stay separate.</p>
         <a class="small-link" href="https://github.com/mjpuma/AgRichterScale/blob/main/README.md#foodnutritiondb-energy-reporting">Repository instructions</a>
       </article>
       <article class="model" id="watershed-food">
         <div class="model-meta"><span class="number">02</span><p class="eyebrow">Spatial exposure</p></div>
         <h3><a href="https://github.com/mjpuma/WatershedFood">WatershedFood</a></h3>
-        <p class="question">Maps crop production within river basins and shows how much falls in each country a basin crosses.</p>
-        <p class="handoff"><strong>Reported quantity</strong><br>Paddy rice in metric tons by basin and country. Milling assumptions are stated separately.</p>
+        <p class="question">How much production is exposed to a basin-scale hazard? Crop output is mapped to watersheds and to the countries they intersect.</p>
+        <p class="handoff"><strong>Reported quantity</strong><br>Paddy metric tons by basin and country, with an explicit milling assumption.</p>
         <a class="small-link" href="https://github.com/mjpuma/WatershedFood/blob/main/README.md#foodnutritiondb-energy-reporting">Repository instructions</a>
       </article>
       <article class="model" id="food-shock-cascade">
         <div class="model-meta"><span class="number">03</span><p class="eyebrow">Network propagation</p></div>
         <h3><a href="https://github.com/mjpuma/FoodShockCascadeModel">Food Shock Cascade</a></h3>
-        <p class="question">Traces how a crop loss affects food available for domestic use as countries adjust trade and draw down stocks.</p>
-        <p class="handoff"><strong>Reported quantity</strong><br>Modeled losses in metric tons. Rice is reported on a milled basis.</p>
+        <p class="question">Who bears the shortfall after trade and stocks adjust? The model estimates country-level changes in domestic use under specified allocation rules.</p>
+        <p class="handoff"><strong>Reported quantity</strong><br>Modeled loss metric tons. Rice is already milled in these outputs.</p>
         <a class="small-link" href="https://github.com/mjpuma/FoodShockCascadeModel/blob/master/README.md#foodnutritiondb-energy-reporting">Repository instructions</a>
       </article>
       <article class="model" id="virtual-water">
         <div class="model-meta"><span class="number">04</span><p class="eyebrow">Resource dependence</p></div>
         <h3><a href="https://github.com/mjpuma/FoodTradeNetwork">Virtual Water Trade</a></h3>
-        <p class="question">Links food imports to the water used in the regions that grew the crops.</p>
-        <p class="handoff"><strong>Reported quantity</strong><br>Shipments in metric tons, counted once even when several water sources are tracked.</p>
+        <p class="question">Which producing regions and water resources support consumption elsewhere? Bilateral trade reveals dependencies that national production totals obscure.</p>
+        <p class="handoff"><strong>Reported quantity</strong><br>Original shipment metric tons, counted once across water categories. The water volumes are not converted to calories.</p>
         <a class="small-link" href="https://github.com/mjpuma/FoodTradeNetwork/blob/main/README.md#foodnutritiondb-energy-reporting">Repository instructions</a>
       </article>
     </div>
   </section>
   <section class="example" id="rice-handoff" aria-labelledby="handoff-heading">
     <p class="eyebrow">02 / Worked example · U.S. rice</p>
-    <h2 id="handoff-heading">A rice harvest loss in the Mississippi Basin</h2>
-    <p class="section-dek">Suppose flooding cuts the U.S. rice harvest in the Mississippi Basin. Where would buyers feel the loss? The answer depends on who buys that rice, what other suppliers they can turn to, and when stocks are released.</p>
+    <h2 id="handoff-heading">From basin exposure to a national trade shock</h2>
+    <p class="section-dek">Take a hypothetical rice harvest loss in the Mississippi Basin. The basin locates the disruption; trade and stocks determine where a shortfall might be felt.</p>
     <ol class="stages">
-      <li><strong>WatershedFood</strong><span>Estimate how much of the rice harvest is exposed.</span></li>
-      <li><strong>Food Shock Cascade</strong><span>Follow the loss through trade and compare what happens with and without releases from stocks.</span></li>
-      <li><strong>FoodNutritionDB</strong><span>Convert a modeled rice shortfall into calories. A country’s food supply can change without telling us which households can afford it.</span></li>
+      <li><strong>WatershedFood</strong><span>Locate the rice production exposed to a harvest shock in the U.S. portion of the basin.</span></li>
+      <li><strong>Food Shock Cascade</strong><span>Ask how a loss of milled rice might spread through the trade network as countries draw stocks and adjust shipments.</span></li>
+      <li><strong>FoodNutritionDB</strong><span>Express the resulting shortfall in terms of food energy, without assuming who can afford or access the remaining supply.</span></li>
     </ol>
-    <p class="qualification">We can use the simulation to compare policies. A harder question is what makes a government change course, and whether what it learns from one shock leaves it better prepared for the next.</p>
+    <p class="qualification">The next research question is behavioral: when do governments release reserves, hold them back, or restrict exports, and how do those choices shift the burden?</p>
   </section>
   <section class="notes portfolio" id="broader-portfolio" aria-labelledby="portfolio-heading">
-    <p class="eyebrow">03 / Evidence and application</p>
-    <h2 id="portfolio-heading">How evidence informs a response</h2>
-    <p class="portfolio-intro">To judge a response, I need to know more than the size of the shortfall. Where are households already vulnerable? What happened in past crises? What can agencies still buy and deliver? These projects address questions the trade models alone can’t answer.</p>
+    <p class="eyebrow">03 / Broader research program</p>
+    <h2 id="portfolio-heading">From physical exposure to human consequences</h2>
+    <p class="portfolio-intro">A national shortfall is not in itself evidence of household food insecurity, displacement, or famine. Related projects extend the inquiry on either side of the trade models: toward the physical origins of exposure, the historical evidence on human consequences, and the decisions institutions can make. These are scientific connections, not software integrations.</p>
     <div class="portfolio-grid">
       <article class="portfolio-card">
-        <h3>Climate, water, and crops</h3>
-        <p>Climate and water data help locate the hazard. Crop maps show what is exposed.</p>
+        <h3>Where does exposure come from?</h3>
+        <p>Climate and hydrology shape the hazard. Landscapes and crop portfolios determine which production is in its path.</p>
         <ul>
           <li><a href="https://github.com/mjpuma/CMIP_RiverBasin">CMIP River Basin</a><span>Climate projections at watershed scale</span></li>
           <li><a href="https://github.com/mjpuma/SoilWaterFlow">SoilWaterFlow</a> and <a href="https://github.com/mjpuma/SpatialSoilMoisture">Spatial Soil</a><span>Soil water dynamics and spatial variability</span></li>
-          <li><a href="https://github.com/mjpuma/RiverDeltaModel">RiverDeltaModel</a> and <a href="https://github.com/mjpuma/tessera">TESSERA</a><span>River-delta landscapes and crop diversity</span></li>
+          <li><a href="https://github.com/mjpuma/RiverDeltaModel">RiverDeltaModel</a> and <a href="https://github.com/mjpuma/tessera">TESSERA</a><span>Landscape dynamics and crop portfolio diversity, respectively</span></li>
         </ul>
       </article>
       <article class="portfolio-card">
-        <h3>Famine and migration</h3>
-        <p>Historical records show how crises played out. Migration data help trace where people moved and which countries received them.</p>
+        <h3>What do historical records show?</h3>
+        <p>Famine records and mobility data describe outcomes and patterns that cannot be read off a trade balance.</p>
         <ul>
           <li><a href="https://github.com/mjpuma/faminewatch-datasets">FamineWatch Datasets</a><span>Historical famine evidence</span></li>
           <li><a href="https://github.com/mjpuma/RolesMigrationRefugees">Migration &amp; Refugee Network Roles</a><span>Countries’ roles in international movement networks</span></li>
         </ul>
       </article>
       <article class="portfolio-card">
-        <h3>Humanitarian decisions</h3>
-        <p>A warning is more useful when agencies know what they can buy, how long delivery will take, and what alternatives they have if supplies fall short.</p>
+        <h3>Which responses are feasible?</h3>
+        <p>Procurement and response tools ask which options are feasible under operational constraints, not simply which shocks are largest.</p>
         <ul>
-          <li><a href="./software.html#theme-decisions">TherapeuticProvisioning</a><span>Sourcing nutrition supplies</span></li>
-          <li><a href="https://github.com/mjpuma/response-choice-atlas">Response Choice Atlas</a><span>Compare response options under different constraints</span></li>
+          <li><a href="./software.html#theme-decisions">TherapeuticProvisioning</a><span>Procurement choices for nutrition supplies</span></li>
+          <li><a href="https://github.com/mjpuma/response-choice-atlas">Response Choice Atlas</a><span>Comparison of response options under different conditions</span></li>
           <li><a href="./HumanitarianNutrition/">Humanitarian Nutrition</a><span>Product specifications and historical procurement evidence</span></li>
         </ul>
       </article>
