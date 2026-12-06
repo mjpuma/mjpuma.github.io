@@ -46,6 +46,7 @@
     .figure-destination .eyebrow{color:#f0d18e}.figure-destination h3{font-size:clamp(1.65rem,3vw,2.22rem);margin:3px 0}
     .figure-destination a{color:#e8f5fb}.figure-destination p:not(.eyebrow){font-size:.87rem}
     figcaption{font-size:.82rem;color:#39535f;margin-top:12px;max-width:800px}
+    .nutrition-next{font-size:.9rem;color:var(--muted);border-left:3px solid #799eac;padding:3px 0 3px 14px;margin:-19px 0 30px;max-width:800px}.nutrition-next strong{color:var(--navy)}
     .analytical h2{font-size:clamp(1.85rem,3.3vw,2.6rem)}
     .section-dek{max-width:775px;color:var(--muted);margin:-3px 0 15px}
     .portfolio{border-top:1px solid var(--line);margin-top:34px;padding-top:25px}
@@ -95,8 +96,8 @@
     </header>
     <figure class="connection-figure" aria-labelledby="figure-title" aria-describedby="figure-caption">
       <div class="figure-heading">
-        <p class="eyebrow">Figure 01 / Shared measurement</p>
-        <h3 id="figure-title">Four independent tools, one reporting convention</h3>
+        <p class="eyebrow">Figure 01 / Converting model results</p>
+        <h3 id="figure-title">Four ways to express results in calories</h3>
       </div>
       <div class="figure-branches">
         <a class="branch" href="#ag-richter"><span class="branch-index">01 / Magnitude</span><strong>AgRichter Scale</strong><span class="branch-data">National production</span></a>
@@ -105,12 +106,13 @@
         <a class="branch" href="#virtual-water"><span class="branch-index">04 / Dependence</span><strong>Virtual Water Trade</strong><span class="branch-data">Shipment mass</span></a>
       </div>
       <div class="figure-destination" id="shared-reporting">
-        <div><p class="eyebrow">Shared reporting layer</p><h3><a href="./FoodNutritionDB/">FoodNutritionDB</a></h3></div>
-        <p>Selected quantities are expressed as commodity energy equivalents. Each conversion records the food form, reference factor, and any processing assumption.<br><a class="small-link" href="https://github.com/mjpuma/FoodNutritionDB/blob/fe397b5b00f0402e2688efc5798130115d51447d/docs/model-energy-reporting.md">Versioned reporting method</a></p>
+        <div><p class="eyebrow">Food composition reference</p><h3><a href="./FoodNutritionDB/">FoodNutritionDB</a></h3></div>
+        <p><strong>After a run:</strong> Use reference values from the database to express selected results in calories. Each conversion records the food form, reference factor, and any processing assumption.<br><a class="small-link" href="https://github.com/mjpuma/FoodNutritionDB/blob/fe397b5b00f0402e2688efc5798130115d51447d/docs/model-energy-reporting.md">Versioned reporting method</a></p>
       </div>
-      <figcaption id="figure-caption">Arrows show reporting paths, not coupled simulations. A common unit does not make production, shipment, and loss quantities interchangeable or additive. Commodity energy is not dietary intake.</figcaption>
+      <figcaption id="figure-caption">The arrows show conversions after a run, not links between models. A common unit does not make production, shipments, and losses interchangeable. These calorie equivalents do not measure dietary intake.</figcaption>
     </figure>
-    <div class="section-intro analytical"><h2 id="tools-heading">What each tool identifies</h2><p>What the model explains is not always what it passes to the reporting layer.</p></div>
+    <aside class="nutrition-next" aria-label="Model inputs"><p><strong>Before a run (proposed):</strong> Use the same food composition reference to convert production, stocks, trade, and shocks to calories before the simulation. Food Shock Cascade is the first candidate. Its existing kilocalorie scenarios are separate from this new database connection.</p></aside>
+    <div class="section-intro analytical"><h2 id="tools-heading">What each tool identifies</h2><p>What the model explains is not always the quantity converted to calories.</p></div>
     <div class="models">
       <article class="model" id="ag-richter">
         <div class="model-meta"><span class="number">01</span><p class="eyebrow">Shock magnitude</p></div>
