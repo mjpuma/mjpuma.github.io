@@ -46,7 +46,7 @@
     .figure-destination .eyebrow{color:#f0d18e}.figure-destination h3{font-size:clamp(1.65rem,3vw,2.22rem);margin:3px 0}
     .figure-destination a{color:#e8f5fb}.figure-destination p:not(.eyebrow){font-size:.87rem}
     figcaption{font-size:.82rem;color:#39535f;margin-top:12px;max-width:800px}
-    .nutrition-next{font-size:.9rem;color:var(--muted);border-left:3px solid #799eac;padding:3px 0 3px 14px;margin:-19px 0 30px;max-width:800px}.nutrition-next strong{color:var(--navy)}
+    .nutrition-next{font-size:.9rem;color:var(--muted);border-left:3px solid #799eac;padding:3px 0 3px 14px;margin:-19px 0 30px;max-width:800px}.nutrition-next strong{color:var(--navy)}.nutrition-next p+p{margin-top:.55rem}
     .analytical h2{font-size:clamp(1.85rem,3.3vw,2.6rem)}
     .section-dek{max-width:775px;color:var(--muted);margin:-3px 0 15px}
     .portfolio{border-top:1px solid var(--line);margin-top:34px;padding-top:25px}
@@ -79,8 +79,8 @@
   <div class="wrap hero-content">
     <p class="eyebrow">Research model connections</p>
     <h1>From harvest shocks<br class="hero-break"> to crisis decisions</h1>
-    <p class="dek"><strong>How do people and institutions decide under stress?</strong> Releasing grain stocks or restricting exports can change who bears a shortage. How those choices are made is still an open question in food-system modeling.</p>
-    <p class="dek">The tools below trace how crises unfold under specified rules. They provide a foundation for testing how cognition and strategic interaction shape those outcomes. Game theory and quantum-inspired probability are avenues to explore, not features of these tools.</p>
+    <p class="dek"><strong>Who bears a food shortage, and why?</strong> Where crops fail matters. So does what people do next: governments can release grain stocks or restrict exports, shifting the effects of a local shock.</p>
+    <p class="dek">These models trace how harvest losses spread under specified trade and stock rules. The broader research asks how people and institutions choose those responses under stress. Game theory and quantum-inspired probability are possible approaches to that question, not features of the models shown here.</p>
     <a class="hero-link" href="#research-map">Explore the model map <span aria-hidden="true">↓</span></a>
     <a class="hero-link" href="#broader-portfolio">Broader research program <span aria-hidden="true">↓</span></a>
   </div>
@@ -91,13 +91,13 @@
       <p class="eyebrow">01 / Scientific premise</p>
       <h2 id="models-heading">The geography of production is not the geography of risk</h2>
       <p>Watersheds organize the physical exposure to drought and flooding. Countries organize trade and hold stocks. These boundaries rarely coincide. Two harvest losses of the same size can therefore have very different consequences, depending on whether the affected region supplies a major exporter, whether importers have alternatives, and whether stocks can bridge the shortfall.</p>
-      <p>The research separates four questions: how large the disruption is, where production is exposed, how a shortfall moves through trade, and which water resources that trade depends on. Each requires a different unit of analysis. Keeping those distinctions visible makes it possible to test the links rather than assume them.</p>
+      <p>The tools below estimate the size of a harvest loss, locate exposed production, trace changes in trade and domestic use, and identify the water resources that support trade. A tonne of lost crop, a tonne of processed food, and a calorie available for consumption answer different questions. The conversion depends on which question the model is meant to answer.</p>
       <p class="foundations">Research foundations: <a href="https://doi.org/10.1088/1748-9326/10/2/024007">Global food-system fragility (Puma et al., 2015)</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.3389/fsufs.2020.00026">Cascading production shocks (Heslin et al., 2020)</a></p>
     </header>
     <figure class="connection-figure" aria-labelledby="figure-title" aria-describedby="figure-caption">
       <div class="figure-heading">
         <p class="eyebrow">Figure 01 / Converting model results</p>
-        <h3 id="figure-title">Four ways to express results in calories</h3>
+        <h3 id="figure-title">A shared reference for food energy</h3>
       </div>
       <div class="figure-branches">
         <a class="branch" href="#ag-richter"><span class="branch-index">01 / Magnitude</span><strong>AgRichter Scale</strong><span class="branch-data">National production</span></a>
@@ -107,11 +107,14 @@
       </div>
       <div class="figure-destination" id="shared-reporting">
         <div><p class="eyebrow">Food composition reference</p><h3><a href="./FoodNutritionDB/">FoodNutritionDB</a></h3></div>
-        <p><strong>After a run:</strong> Use reference values from the database to express selected results in calories. Each conversion records the food form, reference factor, and any processing assumption.<br><a class="small-link" href="https://github.com/mjpuma/FoodNutritionDB/blob/fe397b5b00f0402e2688efc5798130115d51447d/docs/model-energy-reporting.md">Versioned reporting method</a></p>
+        <p><strong>After a run:</strong> FoodNutritionDB expresses selected outputs as calorie equivalents. The conversion records the food form, reference factor, and any processing assumption. It does not change the simulation.<br><a class="small-link" href="https://github.com/mjpuma/FoodNutritionDB/blob/fe397b5b00f0402e2688efc5798130115d51447d/docs/model-energy-reporting.md">Versioned reporting method</a></p>
       </div>
       <figcaption id="figure-caption">The arrows show conversions after a run, not links between models. A common unit does not make production, shipments, and losses interchangeable. These calorie equivalents do not measure dietary intake.</figcaption>
     </figure>
-    <aside class="nutrition-next" aria-label="Model inputs"><p><strong>Before a run (proposed):</strong> Use the same food composition reference to convert production, stocks, trade, and shocks to calories before the simulation. Food Shock Cascade is the first candidate. Its existing kilocalorie scenarios are separate from this new database connection.</p></aside>
+    <aside class="nutrition-next" aria-label="Converting model inputs">
+      <p><strong>Before a run: two different conversions.</strong> Bread to calories estimates the food energy lost. Bread to flour to wheat equivalent estimates the amount of wheat needed to make it. The <a href="https://doi.org/10.1038/nature21403">groundwater depletion study</a> used this second kind of conversion: it mapped processed trade to primary-crop mass before estimating the depletion embedded in trade.</p>
+      <p><strong>What is tested:</strong> The annual Food Shock Cascade verification ran in tonnes. Older scenarios used already-converted kilocalorie inputs. Building new calorie-based inputs from FoodNutritionDB and testing a processed-food shock are separate steps, not part of the annual verification.</p>
+    </aside>
     <div class="section-intro analytical"><h2 id="tools-heading">What each tool identifies</h2><p>What the model explains is not always the quantity converted to calories.</p></div>
     <div class="models">
       <article class="model" id="ag-richter">
@@ -153,7 +156,7 @@
       <li><strong>Food Shock Cascade</strong><span>Apply the model’s 0.67 milling factor once. The resulting loss, about 377,000 tonnes of milled rice, enters the 2020 trade network.</span></li>
       <li><strong>FoodNutritionDB</strong><span>Express selected modeled losses as energy equivalents after the run. Reporting does not alter the cascade.</span></li>
     </ol>
-    <p class="qualification"><strong>What this demonstrates:</strong> A basin-scale production estimate can be passed to a national trade simulation when the reporting year and commodity form are explicit. The pilot does not establish the effects of an observed disaster, and the handoff is not automated.</p>
+    <p class="qualification"><strong>What this demonstrates:</strong> A basin-scale production estimate can be passed to a national trade simulation when the reporting year and commodity form are explicit. The simulation ran in tonnes of milled rice, not calories. It did not reproduce an observed disaster, and the handoff is not automated.</p>
   </section>
   <section class="notes portfolio" id="broader-portfolio" aria-labelledby="portfolio-heading">
     <p class="eyebrow">03 / Broader research program</p>
